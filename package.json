@@ -1,0 +1,5 @@
+{
+  "name": "fidiz",
+  "version": "0.1.0",
+  "description": "fidiz - range overlap for dates and durations, in TypeScript"
+}
